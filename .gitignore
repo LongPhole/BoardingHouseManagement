@@ -1,0 +1,41 @@
+# --- Maven ---
+target/
+**/target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# --- Eclipse ---
+.classpath
+.project
+.settings/
+bin/
+
+# --- Visual Studio Code ---
+.vscode/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Docker & Database ---
+postgres_data/
+pgdata/
+docker-compose.override.yml
+
+# --- Secrets & Environment Variables ---
+.env
+env.properties
